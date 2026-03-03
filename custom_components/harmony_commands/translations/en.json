@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Harmony Commands",
+        "description": "This integration will create button entities for every command on every device across your {hub_count} Harmony hub(s).\n\nEach button sends the corresponding command when pressed.\n\nClick Submit to set up."
+      }
+    },
+    "error": {
+      "no_harmony_hubs": "No Harmony hubs found. Please set up the Harmony integration first."
+    },
+    "abort": {
+      "already_configured": "Harmony Commands is already configured."
+    }
+  }
+}

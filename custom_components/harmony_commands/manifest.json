@@ -1,0 +1,13 @@
+{
+  "domain": "harmony_commands",
+  "name": "Harmony Commands",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "after_dependencies": ["harmony"],
+  "documentation": "https://github.com/jacobwtyler/harmony-commands",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "requirements": [],
+  "version": "1.0.0"
+}
