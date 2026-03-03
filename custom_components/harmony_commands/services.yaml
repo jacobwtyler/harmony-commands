@@ -1,0 +1,2 @@
+# Services are registered dynamically per hub at runtime.
+# See __init__.py _register_hub_services() for details.
